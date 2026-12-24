@@ -6,11 +6,11 @@
   "author": "jiangzhouzimariner-bot",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism.git"
+    "url": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism-For-DSH.git"
   },
-  "homepage": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism#readme",
+  "homepage": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism-For-DSH#readme",
   "bugs": {
-    "url": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism/issues"
+    "url": "https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism-For-DSH/issues"
   },
   "type": "module",
   "main": "lib/index.js",
